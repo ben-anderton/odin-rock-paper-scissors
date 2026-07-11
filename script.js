@@ -9,16 +9,18 @@ console.log("Hello World");
 // Return result
 
 function getComputerChoice() {
-    let result = "none"
+    let computerChoice = "none";
 
     Math.random(choice)
     if (choice <= .33) {
-        result = "Rock";
+        computerChoice = "Rock";
     } else if (choice > .33 && choice <= .67) {
-        result = "Paper";
+        computerChoice = "Paper";
     } else {
-        result = "Scissors";
+        computerChoice = "Scissors";
     }
 
-    console.log(result)
+    return(computerChoice);
 }
+
+console.log (computerChoice);
