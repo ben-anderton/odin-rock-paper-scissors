@@ -9,18 +9,14 @@ console.log("Hello World");
 // Return result
 
 function getComputerChoice() {
-    let computerChoice = "none";
 
-    Math.random(choice)
-    if (choice <= .33) {
-        computerChoice = "Rock";
-    } else if (choice > .33 && choice <= .67) {
-        computerChoice = "Paper";
+    let i = Math.random()
+
+    if (i <= .33) {
+        console.log("Rock");
+    } else if (i > .33 && i <= .67) {
+        console.log("Paper");
     } else {
-        computerChoice = "Scissors";
+        console.log("Scissors");
     }
-
-    return(computerChoice);
 }
-
-console.log (computerChoice);
