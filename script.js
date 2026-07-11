@@ -9,7 +9,7 @@ console.log("Hello World");
 // Return result
 
 function getComputerChoice() {
-    let result = String
+    let result = "none"
 
     Math.random(choice)
     if (choice <= .33) {
