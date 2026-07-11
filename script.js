@@ -20,3 +20,8 @@ function getComputerChoice() {
         console.log("Scissors");
     }
 }
+
+function getHumanChoice() {
+    let humanChoice = prompt("Let's play Rock, Paper, Scissors! Make Your Choice");
+    console.log(humanChoice);
+}
