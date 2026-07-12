@@ -8,8 +8,6 @@ console.log("Hello World");
 // Random number generated
 // Return result
 
-let humanScore = 0
-let computerScore = 0
 
 function getComputerChoice() {
 
@@ -48,28 +46,70 @@ function playRound(humanChoice, computerChoice) {
     // Results Judging Logic
     if (humanChoice === "rock" && computerChoice === "paper") {
         console.log("You lose! Paper beats Rock.");
+        alert("You lose! Paper beats Rock.");
         computerScore += 1;
     } else if (humanChoice === "rock" && computerChoice === "scissors") {
         console.log("You win! Rock beats Scissors.");
+        alert("You win! Rock beats Scissors.");
         humanScore += 1 ;
     } else if (humanChoice === "paper" && computerChoice === "scissors") {
         console.log("You lose! Scissors beats Paper.");
+        alert("You lose! Scissors beats Paper.");
         computerScore += 1;
     } else if (humanChoice === "paper" && computerChoice === "rock") {
         console.log("You win! Paper beats Rock.");
+        alert("You win! Paper beats Rock.");
         humanScore += 1 ;
     } else if (humanChoice === "scissors" && computerChoice === "rock") {
         console.log("You lose! Rock beats Scissors.");
+        alert("You lose! Rock beats Scissors.");
         computerScore += 1;
     } else if (humanChoice === "scissors" && computerChoice === "paper") {
         console.log("You win! Scissors beats Paper.");
+        alert("You win! Scissors beats Paper.");
         humanScore += 1 ;
     } else {
-        console.log("Draw. Play again.")
+        console.log("Draw. Play again.");
+        alert("Draw. Play again.");
     }
 
 }
-const humanSelection = getHumanChoice();
-const computerSelection = getComputerChoice();
 
-playRound(humanSelection, computerSelection);
+    let humanScore = 0;
+    let computerScore = 0;
+
+function playGame() {
+
+    humanScore = 0;
+    computerScore = 0;
+
+    const humanSelectionFirstRound = getHumanChoice();
+    const computerSelectionFirstRound = getComputerChoice();
+    playRound(humanSelectionFirstRound, computerSelectionFirstRound);
+    
+    const humanSelectionSecondRound = getHumanChoice();
+    const computerSelectionSecondRound = getComputerChoice();
+    playRound(humanSelectionSecondRound, computerSelectionSecondRound);
+    
+    const humanSelectionThirdRound = getHumanChoice();
+    const computerSelectionThirdRound = getComputerChoice();
+    playRound(humanSelectionThirdRound, computerSelectionThirdRound);
+    
+    const humanSelectionFourthRound = getHumanChoice();
+    const computerSelectionFourthRound = getComputerChoice();
+    playRound(humanSelectionFourthRound, computerSelectionFourthRound);
+    
+    const humanSelectionFifthRound = getHumanChoice();
+    const computerSelectionFifthRound = getComputerChoice();
+    playRound(humanSelectionFifthRound, computerSelectionFifthRound);
+
+    if (humanScore > computerScore) {
+        alert("You win the Game! You beat the odds...and the AI!")
+    } else if (humanScore < computerScore) {
+        alert("You lose the Game! Don't let the machine get you down :(")
+    } else {
+        alert("Well, well, well. Looks like you're as smart a fifth grader...")
+    }
+}
+
+playGame();
