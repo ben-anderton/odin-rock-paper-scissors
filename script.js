@@ -8,6 +8,9 @@ console.log("Hello World");
 // Random number generated
 // Return result
 
+let humanScore = 0
+let computerScore = 0
+
 function getComputerChoice() {
 
     let i = Math.random()
