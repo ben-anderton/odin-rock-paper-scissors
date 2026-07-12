@@ -8,6 +8,8 @@ console.log("Hello World");
 // Random number generated
 // Return result
 
+    let humanScore = 0;
+    let computerScore = 0;
 
 function getComputerChoice() {
 
@@ -45,70 +47,79 @@ function playRound(humanChoice, computerChoice) {
 
     // Results Judging Logic
     if (humanChoice === "rock" && computerChoice === "paper") {
-        console.log("You lose! Paper beats Rock.");
-        alert("You lose! Paper beats Rock.");
         computerScore += 1;
+        console.log("You lose! Paper beats Rock. Score -> You: " + humanScore + " AI: " + computerScore);
+        alert("You lose! Paper beats Rock.\n\nScore -> You: " + humanScore + " AI: " + computerScore);
+        
     } else if (humanChoice === "rock" && computerChoice === "scissors") {
-        console.log("You win! Rock beats Scissors.");
-        alert("You win! Rock beats Scissors.");
         humanScore += 1 ;
+        console.log("You win! Rock beats Scissors. Score -> You: " + humanScore + " AI: " + computerScore);
+        alert("You win! Rock beats Scissors.\n\nScore -> You: " + humanScore + " AI: " + computerScore);
+        
     } else if (humanChoice === "paper" && computerChoice === "scissors") {
-        console.log("You lose! Scissors beats Paper.");
-        alert("You lose! Scissors beats Paper.");
         computerScore += 1;
+        console.log("You lose! Scissors beats Paper. Score -> You: " + humanScore + " AI: " + computerScore);
+        alert("You lose! Scissors beats Paper.\n\nScore -> You: " + humanScore + " AI: " + computerScore);
+        
     } else if (humanChoice === "paper" && computerChoice === "rock") {
-        console.log("You win! Paper beats Rock.");
-        alert("You win! Paper beats Rock.");
         humanScore += 1 ;
+        console.log("You win! Paper beats Rock. Score -> You: " + humanScore + " AI: " + computerScore);
+        alert("You win! Paper beats Rock.\n\nScore -> You: " + humanScore + " AI: " + computerScore);
+        
     } else if (humanChoice === "scissors" && computerChoice === "rock") {
-        console.log("You lose! Rock beats Scissors.");
-        alert("You lose! Rock beats Scissors.");
         computerScore += 1;
+        console.log("You lose! Rock beats Scissors. Score -> You: " + humanScore + " AI: " + computerScore);
+        alert("You lose! Rock beats Scissors.\n\nScore -> You: " + humanScore + " AI: " + computerScore);
+        
     } else if (humanChoice === "scissors" && computerChoice === "paper") {
-        console.log("You win! Scissors beats Paper.");
-        alert("You win! Scissors beats Paper.");
         humanScore += 1 ;
+        console.log("You win! Scissors beats Paper. Score -> You: " + humanScore + " AI: " + computerScore);
+        alert("You win! Scissors beats Paper.\n\nScore -> You: " + humanScore + " AI: " + computerScore);
+        
     } else {
-        console.log("Draw. Play again.");
-        alert("Draw. Play again.");
+        console.log("Draw. Play again. Score -> You: " + humanScore + " AI: " + computerScore);
+        alert("Draw. Play again.\n\nScore -> You: " + humanScore + " AI: " + computerScore);
     }
 
 }
-
-    let humanScore = 0;
-    let computerScore = 0;
 
 function playGame() {
 
     humanScore = 0;
     computerScore = 0;
 
+    alert("Time to play Rock Paper Scissors");
+    alert ("ROUND ONE");
     const humanSelectionFirstRound = getHumanChoice();
     const computerSelectionFirstRound = getComputerChoice();
     playRound(humanSelectionFirstRound, computerSelectionFirstRound);
     
+    alert ("ROUND TWO");
     const humanSelectionSecondRound = getHumanChoice();
     const computerSelectionSecondRound = getComputerChoice();
     playRound(humanSelectionSecondRound, computerSelectionSecondRound);
     
+    alert ("ROUND THREE");
     const humanSelectionThirdRound = getHumanChoice();
     const computerSelectionThirdRound = getComputerChoice();
     playRound(humanSelectionThirdRound, computerSelectionThirdRound);
     
+    alert ("ROUND FOUR");
     const humanSelectionFourthRound = getHumanChoice();
     const computerSelectionFourthRound = getComputerChoice();
     playRound(humanSelectionFourthRound, computerSelectionFourthRound);
     
+    alert ("ROUND FIVE");
     const humanSelectionFifthRound = getHumanChoice();
     const computerSelectionFifthRound = getComputerChoice();
     playRound(humanSelectionFifthRound, computerSelectionFifthRound);
 
     if (humanScore > computerScore) {
-        alert("You win the Game! You beat the odds...and the AI!")
+        alert("You win the Game! You beat the odds...and the AI!\n\nScore -> You: " + humanScore + " AI: " + computerScore)
     } else if (humanScore < computerScore) {
-        alert("You lose the Game! Don't let the machine get you down :(")
+        alert("You lose the Game! Don't let the machine get you down :(\n\nScore -> You: " + humanScore + " AI: " + computerScore)
     } else {
-        alert("Well, well, well. Looks like you're as smart a fifth grader...")
+        alert("Well, well, well. Looks like you're as smart a fifth grader...\n\nScore -> You: " + humanScore + " AI: " + computerScore)
     }
 }
 
